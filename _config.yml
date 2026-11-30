@@ -1,7 +1,7 @@
 title: "Design Patterns for Python, ML & AI — The Complete Guide"
 description: "From Principles to Production: GoF classics, Pythonic idioms, PyTorch patterns, MLOps architecture, and agentic AI design patterns."
 baseurl: "/design-patterns"
-url: "https://karam-nus.github.io"
+url: "https://divine-benevolence.github.io"
 
 markdown: kramdown
 highlighter: rouge

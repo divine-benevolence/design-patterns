@@ -9,7 +9,7 @@ permalink: /
 
 ## Who This Is For
 
-You write Python. You train models. Maybe you've shipped something to production. But **design patterns** — the proven vocabulary of software architecture — are what separate a collection of scripts from a system you can reason about, test, and extend. This guide covers the complete landscape: from the Gang of Four patterns applied to real ML code, through PyTorch-specific idioms and MLOps architecture, to the design patterns behind modern LLM pipelines and AI agent systems. This is the companion to the [Software Engineering for ML](https://github.com/karam-nus/software) guide — where that guide covers process and tooling, this one covers structure and design.
+You write Python. You train models. Maybe you've shipped something to production. But **design patterns** — the proven vocabulary of software architecture — are what separate a collection of scripts from a system you can reason about, test, and extend. This guide covers the complete landscape: from the Gang of Four patterns applied to real ML code, through PyTorch-specific idioms and MLOps architecture, to the design patterns behind modern LLM pipelines and AI agent systems. This is the companion to the [Software Engineering for ML](https://github.com/divine-benevolence/software) guide — where that guide covers process and tooling, this one covers structure and design.
 
 ## 📋 Table of Contents
 
