@@ -1,0 +1,48 @@
+- {"t": "Interface", "d": "What two pieces must know of each other to fit: names, inputs and outputs, and nothing more.", "u": "/02_solid_principles", "a": ["interfaces"]}
+- {"t": "Outline", "d": "This book’s plain word for an interface.", "u": "/02_solid_principles", "a": ["outlines"]}
+- {"t": "Seam", "d": "The place where a program is cut into two pieces that can change without each other.", "u": "/01_introduction", "a": ["seams"]}
+- {"t": "Protocol", "d": "Python’s way to write down an outline. Whatever has the methods fits, without inheriting.", "u": "/02_solid_principles"}
+- {"t": "Composition", "d": "Building something by holding other things, instead of inheriting from them.", "u": "/02_solid_principles"}
+- {"t": "Dataclass", "d": "A Python class that mainly holds named values. Python writes the dull parts.", "u": "/03_python_idioms", "a": ["dataclasses"]}
+- {"t": "Generator", "d": "A function with yield. It hands out one value at a time and pauses in between.", "u": "/21_iterator", "a": ["generators"]}
+- {"t": "Closure", "d": "A function that remembers values from the place where it was made.", "u": "/03_python_idioms"}
+- {"t": "Shallow copy", "d": "A copy whose outside is new and whose contents are shared with the original.", "u": "/07_prototype"}
+- {"t": "Deep copy", "d": "A copy in which everything is new, all the way down.", "u": "/07_prototype"}
+- {"t": "Singleton", "d": "A thing of which there may be only one.", "u": "/06_registry", "a": ["singletons"]}
+- {"t": "Registry", "d": "A table from names to things, into which new things can put themselves.", "u": "/06_registry", "a": ["registries"]}
+- {"t": "Entry point", "d": "A way for one Python package to announce its plugins to another.", "u": "/06_registry", "a": ["entry points"]}
+- {"t": "Fixture", "d": "In pytest, something a test asks for by naming it as an argument.", "u": "/08_dependency_injection", "a": ["fixtures"]}
+- {"t": "Mock", "d": "A stand-in used in a test in place of something slow or far away.", "u": "/08_dependency_injection", "a": ["mocks"]}
+- {"t": "Tokenizer", "d": "The part of a language model that cuts text into numbered pieces.", "u": "/04_factory", "a": ["tokenizers"]}
+- {"t": "Dispatcher", "d": "The part of PyTorch that finds the right piece of code for an operation and a device.", "u": "/10_adapter_bridge"}
+- {"t": "LoRA", "d": "A thin learned path beside a frozen layer. A cheap way to adapt a large model.", "u": "/11_decorator", "a": ["LoRAs"]}
+- {"t": "Middleware", "d": "Links of a chain around a web program. Each sees the request on the way in and the answer on the way out.", "u": "/18_chain"}
+- {"t": "Callback", "d": "A function that you hand over so that it is called when something happens.", "u": "/16_observer", "a": ["callbacks"]}
+- {"t": "Idempotent", "d": "Doing it twice has the same effect as doing it once.", "u": "/32_resilience"}
+- {"t": "Batch", "d": "A group of examples that go through the network together.", "u": "/31_serving", "a": ["batches"]}
+- {"t": "Loss", "d": "One number that says how wrong the network is.", "u": "/15_strategy", "a": ["losses"]}
+- {"t": "Optimizer", "d": "The part that turns slopes into small changes of the weights.", "u": "/15_strategy", "a": ["optimizers"]}
+- {"t": "Gradient", "d": "The slope for every weight: which way it should move to make the loss smaller.", "u": "/23_module_composition", "a": ["gradients"]}
+- {"t": "Skip connection", "d": "A wire that carries the input of a block around it and adds it to the output.", "u": "/23_module_composition", "a": ["skip connections"]}
+- {"t": "Buffer", "d": "Numbers that belong to a layer and are saved with it, but not learned.", "u": "/25_custom_components", "a": ["buffers"]}
+- {"t": "Collate function", "d": "What turns a list of examples into one batch.", "u": "/25_custom_components"}
+- {"t": "Checkpoint", "d": "A record of the whole state of a run, from which it can go on.", "u": "/26_checkpoint", "a": ["checkpoints"]}
+- {"t": "Safetensors", "d": "A file format for weights that cannot contain code.", "u": "/26_checkpoint"}
+- {"t": "Tensor parallel", "d": "Cutting each matrix of a model into strips, one for each device.", "u": "/27_distributed"}
+- {"t": "FSDP", "d": "Fully sharded data parallel. Every device keeps only a slice of the weights and collects a layer when it is needed.", "u": "/27_distributed"}
+- {"t": "Fingerprint", "d": "A short number computed from a file or text. If the content changes, it changes. Also called a hash.", "u": "/28_data_pipeline", "a": ["fingerprints"]}
+- {"t": "Seed", "d": "The number from which a random generator starts. The same seed gives the same sequence.", "u": "/30_experiment_tracking", "a": ["seeds"]}
+- {"t": "Continuous batching", "d": "Serving a language model so that a finished answer leaves the group and a new one joins after every word.", "u": "/31_serving"}
+- {"t": "Canary", "d": "A new version that serves only a small share of real people at first.", "u": "/31_serving"}
+- {"t": "Bulkhead", "d": "A wall between parts, so that one failing service cannot use up everything.", "u": "/32_resilience", "a": ["bulkheads"]}
+- {"t": "Agent", "d": "A program in which a language model decides on the next step and tools carry it out, in a loop.", "u": "/33_react", "a": ["agents"]}
+- {"t": "Tool call", "d": "A model’s written wish to use a tool, with a name and arguments. Your program decides whether to do it.", "u": "/33_react", "a": ["tool calls"]}
+- {"t": "MCP", "d": "Model Context Protocol. A common plug between AI programs and tools.", "u": "/33_react"}
+- {"t": "Token", "d": "A piece of text as a language model sees it, often a word or part of one.", "u": "/39_memory", "a": ["tokens"]}
+- {"t": "Cascade", "d": "Trying a cheap model first and a dearer one only if the answer is doubtful.", "u": "/34_router", "a": ["cascades"]}
+- {"t": "Mixture of experts", "d": "A network with many blocks of which a small router picks a few for each word.", "u": "/34_router"}
+- {"t": "Reranker", "d": "A model that reads a question and a page together and says how well they fit.", "u": "/37_rag"}
+- {"t": "BM25", "d": "A way to score how well a text matches the words of a question. Rare words count more.", "u": "/37_rag"}
+- {"t": "Handoff", "d": "Passing a whole conversation to another agent or person.", "u": "/38_multi_agent", "a": ["handoffs"]}
+- {"t": "Context rot", "d": "The loss of reliability of a language model as its prompt grows longer.", "u": "/39_memory"}
+- {"t": "Compaction", "d": "Replacing a long conversation by a short summary, in order to go on.", "u": "/39_memory"}

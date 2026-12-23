@@ -1,0 +1,14 @@
+short: Design Patterns
+brand: The Pattern Book
+key: dp
+default_theme: day
+themes: [[day, Tissue], [sepia, Sepia], [night, Night], [signature, Denim], [blueprint, Blueprint], [phosphor, Phosphor], [amber, Amber], [neon, Neon]]
+fonts: "https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&family=Andada+Pro:ital,wght@0,400..800;1,400..800&family=Red+Hat+Mono:wght@400..700&display=swap"
+prose_a: Andada
+prose_b: Sans
+prev: Previous piece
+next: Next piece
+ten_title: Told to a ten-year-old
+search_hint: "Search: callback, plugin, retry, swap a loss…"
+glossary_url: /appendix_c_glossary
+colophon: "Set in Young Serif, Instrument Sans and Andada. Python examples were run with Python 3.13 and PyTorch 2.16 on a processor, and the output shown is what they printed."

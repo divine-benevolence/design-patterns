@@ -1,0 +1,74 @@
+- part: Start here
+  line: 0
+  pages:
+    - { title: Home, url: / }
+    - { title: The Big Picture, url: /big_picture }
+    - { title: The Swatch Book, url: /swatches }
+- part: Where to cut
+  line: 1
+  pages:
+    - { n: 1, title: Why cut at all, url: /01_introduction }
+    - { n: 2, title: Five rules for good seams, url: /02_solid_principles }
+    - { n: 3, title: What Python gives you, url: /03_python_idioms }
+- part: Making things
+  line: 2
+  pages:
+    - { n: 4, title: Factory, url: /04_factory }
+    - { n: 5, title: Builder, url: /05_builder }
+    - { n: 6, title: Registry and singleton, url: /06_registry }
+    - { n: 7, title: Prototype and pool, url: /07_prototype }
+    - { n: 8, title: Dependency injection, url: /08_dependency_injection }
+- part: Fitting things together
+  line: 3
+  pages:
+    - { n: 9, title: Composite, url: /09_composite }
+    - { n: 10, title: Adapter and bridge, url: /10_adapter_bridge }
+    - { n: 11, title: Decorator, url: /11_decorator }
+    - { n: 12, title: Facade, url: /12_facade }
+    - { n: 13, title: Proxy, url: /13_proxy }
+    - { n: 14, title: Flyweight, url: /14_flyweight }
+- part: Who does what
+  line: 4
+  pages:
+    - { n: 15, title: Strategy, url: /15_strategy }
+    - { n: 16, title: Observer, url: /16_observer }
+    - { n: 17, title: Template method, url: /17_template_method }
+    - { n: 18, title: Chain of responsibility, url: /18_chain }
+    - { n: 19, title: Command, url: /19_command }
+    - { n: 20, title: State, url: /20_state }
+    - { n: 21, title: Iterator, url: /21_iterator }
+    - { n: 22, title: Visitor, url: /22_visitor }
+- part: Inside a network
+  line: 5
+  pages:
+    - { n: 23, title: Wiring a network, url: /23_module_composition }
+    - { n: 24, title: Hooks, url: /24_hooks }
+    - { n: 25, title: Parts of your own, url: /25_custom_components }
+    - { n: 26, title: Checkpoint, url: /26_checkpoint }
+    - { n: 27, title: Splitting the work, url: /27_distributed }
+- part: Around a model
+  line: 6
+  pages:
+    - { n: 28, title: Pipeline, url: /28_data_pipeline }
+    - { n: 29, title: Configuration, url: /29_configuration }
+    - { n: 30, title: Run record, url: /30_experiment_tracking }
+    - { n: 31, title: Serving, url: /31_serving }
+    - { n: 32, title: Resilience, url: /32_resilience }
+- part: With language models
+  line: 7
+  pages:
+    - { n: 33, title: Reason and act, url: /33_react }
+    - { n: 34, title: Router, url: /34_router }
+    - { n: 35, title: Orchestrator and workers, url: /35_orchestrator_worker }
+    - { n: 36, title: Maker and checker, url: /36_evaluator_optimizer }
+    - { n: 37, title: Retrieval, url: /37_rag }
+    - { n: 38, title: Agents that talk, url: /38_multi_agent }
+    - { n: 39, title: Memory, url: /39_memory }
+- part: At the back
+  line: 0
+  pages:
+    - { n: A, title: "Which pattern?", url: /appendix_a_quick_reference }
+    - { n: B, title: Bad seams, url: /appendix_b_antipatterns }
+    - { title: The sewing table, url: /labs }
+    - { title: Glossary, url: /appendix_c_glossary }
+    - { title: Sources & Further Reading, url: /sources }
